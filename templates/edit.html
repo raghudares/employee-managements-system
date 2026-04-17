@@ -1,35 +1,20 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
+{% block title %}Edit{% endblock %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edit Employee</title>
-</head>
+{% block content %}
+<div class="col-md-5 mx-auto">
+    <div class="card p-4">
 
-<body>
-    {% extends "base.html" %}
-    {% block content %}
+        <h4>Edit Employee</h4>
 
-    <div class="row justify-content-center">
-        <div class="col-md-5">
-            <div class="card p-4">
+        <form method="POST">
+            <input name="name" value="{{e.name}}" class="form-control mb-3">
+            <input name="dept" value="{{e.dept}}" class="form-control mb-3">
+            <input name="salary" value="{{e.salary}}" class="form-control mb-3">
 
-                <h4>Edit Employee</h4>
+            <button class="btn btn-primary w-100">Update</button>
+        </form>
 
-                <form method="POST">
-                    <input name="name" value="{{ e[1] }}" class="form-control mb-3">
-                    <input name="dept" value="{{ e[2] }}" class="form-control mb-3">
-                    <input name="salary" value="{{ e[3] }}" class="form-control mb-3">
-
-                    <button class="btn btn-primary w-100">Update</button>
-                </form>
-
-            </div>
-        </div>
     </div>
-
-    {% endblock %}
-</body>
-
-</html>
+</div>
+{% endblock %}

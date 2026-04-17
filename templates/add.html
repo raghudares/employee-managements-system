@@ -1,35 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
+{% block title %}Add{% endblock %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Add Employeee</title>
-</head>
+{% block content %}
+<div class="col-md-5 mx-auto">
+    <div class="card p-4">
+        <h4>Add Employee</h4>
 
-<body>
-    {% extends "base.html" %}
-    {% block content %}
+        <form method="POST">
+            <input name="name" class="form-control mb-3" placeholder="Name">
+            <input name="dept" class="form-control mb-3" placeholder="Dept">
+            <input name="salary" class="form-control mb-3" placeholder="Salary">
 
-    <div class="row justify-content-center">
-        <div class="col-md-5">
-            <div class="card p-4">
-
-                <h4>Add Employee</h4>
-
-                <form method="POST">
-                    <input name="name" class="form-control mb-3" placeholder="Name">
-                    <input name="dept" class="form-control mb-3" placeholder="Department">
-                    <input name="salary" class="form-control mb-3" placeholder="Salary">
-
-                    <button class="btn btn-success w-100">Add</button>
-                </form>
-
-            </div>
-        </div>
+            <button class="btn btn-success w-100">Add</button>
+        </form>
     </div>
-
-    {% endblock %}
-</body>
-
-</html>
+</div>
+{% endblock %}

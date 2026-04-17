@@ -1,36 +1,19 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
+{% block content %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Page</title>
-</head>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card p-4">
+            <h4>Contact Us</h4>
 
-<body>
-    {% extends "base.html" %}
-    {% block content %}
-
-    <div class="row justify-content-center">
-        <div class="col-md-6">
-            <div class="card p-4">
-
-                <h4>Contact Us</h4>
-
-                <form method="POST">
-                    <input name="name" class="form-control mb-3" placeholder="Name">
-                    <input name="phone" class="form-control mb-3" placeholder="Phone">
-                    <input name="email" class="form-control mb-3" placeholder="Email">
-                    <textarea name="reason" class="form-control mb-3"></textarea>
-
-                    <button class="btn btn-success w-100">Send</button>
-                </form>
-
-            </div>
+            <form method="POST">
+                <input name="name" class="form-control mb-3" placeholder="Name" required>
+                <input name="email" class="form-control mb-3" placeholder="Email" required>
+                <textarea name="reason" class="form-control mb-3" placeholder="Message" required></textarea>
+                <button class="btn btn-success w-100">Send</button>
+            </form>
         </div>
     </div>
+</div>
 
-    {% endblock %}
-</body>
-
-</html>
+{% endblock %}

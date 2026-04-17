@@ -1,32 +1,17 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
+{% block title %}Forgot{% endblock %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forgot Password</title>
-</head>
+{% block content %}
+<div class="col-md-4 mx-auto">
+    <div class="card p-4">
 
-<body>
-    {% extends "base.html" %}
-    {% block content %}
+        <h4>Forgot Password</h4>
 
-    <div class="row justify-content-center">
-        <div class="col-md-4">
-            <div class="card p-4">
+        <form method="POST">
+            <input name="email" class="form-control mb-3" placeholder="Email">
+            <button class="btn btn-warning w-100">Send Link</button>
+        </form>
 
-                <h4>Forgot Password</h4>
-
-                <form method="POST">
-                    <input name="email" class="form-control mb-3" placeholder="Email">
-                    <button class="btn btn-warning w-100">Send Link</button>
-                </form>
-
-            </div>
-        </div>
     </div>
-
-    {% endblock %}
-</body>
-
-</html>
+</div>
+{% endblock %}

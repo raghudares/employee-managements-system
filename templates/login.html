@@ -1,39 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
+{% block title %}Login{% endblock %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Page</title>
-</head>
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-4">
+        <div class="card p-4">
 
-<body>
-    {% extends "base.html" %}
-    {% block title %}Login{% endblock %}
+            <h4 class="text-center mb-3">Login</h4>
 
-    {% block content %}
-    <div class="row justify-content-center">
-        <div class="col-md-4">
-            <div class="card p-4">
+            <form method="POST">
+                <input type="email" name="email" class="form-control mb-3" placeholder="Email" required>
+                <input type="password" name="password" class="form-control mb-3" placeholder="Password" required>
 
-                <h4 class="text-center mb-3">Login</h4>
+                <button class="btn btn-primary w-100">Login</button>
+            </form>
 
-                <form method="POST">
-                    <input type="email" name="email" class="form-control mb-3" placeholder="Email" required>
-                    <input type="password" name="password" class="form-control mb-3" placeholder="Password" required>
-
-                    <button class="btn btn-primary w-100">Login</button>
-                </form>
-
-                <div class="text-center mt-3">
-                    <a href="/forgot">Forgot Password?</a><br>
-                    <a href="/register">Create Account</a>
-                </div>
-
+            <div class="text-center mt-3">
+                <a href="/forgot">Forgot?</a><br>
+                <a href="/register">Register</a>
             </div>
+
         </div>
     </div>
-    {% endblock %}
-</body>
-
-</html>
+</div>
+{% endblock %}
